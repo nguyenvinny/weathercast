@@ -29,7 +29,7 @@ weather_hist <- function(data) {
     ) +
     ggplot2::labs(
       title = "Distribution of Average Temperatures",
-      x = "Average Temperature (°F)",
+      x = "Average Temperature (\u00B0F)",
       y = "Number of Days"
     ) +
     ggplot2::theme_minimal()

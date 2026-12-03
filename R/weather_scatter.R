@@ -31,7 +31,7 @@ weather_scatter <- function(data) {
     ) +
     ggplot2::labs(
       title = "Temperature vs. Precipitation",
-      x = "Average Temperature (°F)",
+      x = "Average Temperature (\u00B0F)",
       y = "Precipitation"
     ) +
     ggplot2::theme_minimal()

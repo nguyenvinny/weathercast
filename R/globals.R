@@ -1,0 +1,10 @@
+utils::globalVariables(c(
+  "n",
+  "precipitation",
+  "temperature",
+  "temperature_avg",
+  "temperature_max",
+  "temperature_min",
+  "type",
+  "weather_condition"
+))

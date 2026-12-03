@@ -49,7 +49,7 @@ weather_bar <- function(data) {
         unique(weather_data$location)
       ),
       x = "Date",
-      y = "Temperature (°F)",
+      y = "Temperature (\u00B0F)",
       fill = "Temperature"
     ) +
     ggplot2::theme_minimal()
